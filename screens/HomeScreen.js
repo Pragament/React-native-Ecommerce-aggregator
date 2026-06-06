@@ -1,169 +1,156 @@
-// screens/HomeScreen.js
-import React, { useEffect, useState, useCallback, useRef } from 'react';
+import React, { useState } from 'react';
 import {
   View,
   Text,
   FlatList,
   TouchableOpacity,
   TextInput,
-  RefreshControl,
-  Animated,
-  Platform,
+  Image,
   ScrollView,
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
-import ProductCard from './ProductScreen';
+import Svg, { Path, Circle } from 'react-native-svg';
 import styles from './HomeScreen.styles';
 
-const NUTRITION_API = 'https://staticapis.pragament.com/products/vegetables_fruits.json';
-const PRODUCTS_API  = 'https://staticapis.pragament.com/products/categorized_products.json';
+const nutritionDetailed = require('../scraper/nutrition_detailed.json');
 
-// ─── Skeleton placeholder ────────────────────────────────────────────────────
-const SkeletonCard = () => {
-  const pulse = useRef(new Animated.Value(0.4)).current;
-  useEffect(() => {
-    Animated.loop(
-      Animated.sequence([
-        Animated.timing(pulse, { toValue: 1,   duration: 800, useNativeDriver: true }),
-        Animated.timing(pulse, { toValue: 0.4, duration: 800, useNativeDriver: true }),
-      ])
-    ).start();
-  }, []);
-  return (
-    <Animated.View style={[styles.skeletonCard, { opacity: pulse }]}>
-      <View style={styles.skeletonImage} />
-      <View style={styles.skeletonLine} />
-      <View style={[styles.skeletonLine, { width: '60%' }]} />
-    </Animated.View>
-  );
-};
-
-// ─── Main Component ───────────────────────────────────────────────────────────
-const HomeScreen = () => {
-  const navigation = useNavigation();
-
-  const [categories,              setCategories]              = useState([]);
-  const [nutritionData,           setNutritionData]           = useState([]);
-  const [selectedCategoryIndex,   setSelectedCategoryIndex]   = useState(0);
-  const [selectedSubcategoryIndex,setSelectedSubcategoryIndex]= useState(0);
-  const [loading,                 setLoading]                 = useState(true);
-  const [refreshing,              setRefreshing]              = useState(false);
-  const [searchQuery,             setSearchQuery]             = useState('');
-
-  // Indicator animation for category tabs
-  const indicatorX = useRef(new Animated.Value(0)).current;
-  const tabWidths   = useRef({}).current;
-
-  const fetchData = useCallback(async () => {
-    try {
-      const [productRes, nutritionRes] = await Promise.all([
-        fetch(PRODUCTS_API),
-        fetch(NUTRITION_API),
-      ]);
-      const productJson   = await productRes.json();
-      const nutritionJson = await nutritionRes.json();
-      setCategories(productJson.categories || []);
-      setNutritionData([
-        ...(nutritionJson.vegetables || []),
-        ...(nutritionJson.fruits     || []),
-      ]);
-    } catch (err) {
-      console.error('Failed to fetch data:', err);
-    } finally {
-      setLoading(false);
-      setRefreshing(false);
-    }
-  }, []);
-
-  useEffect(() => { fetchData(); }, [fetchData]);
-
-  const onRefresh = () => {
-    setRefreshing(true);
-    fetchData();
-  };
-
-  const handleCategorySelect = (index, x, width) => {
-    setSelectedCategoryIndex(index);
-    setSelectedSubcategoryIndex(0);
-    Animated.spring(indicatorX, {
-      toValue: x,
-      useNativeDriver: true,
-      tension: 60,
-      friction: 8,
-    }).start();
-  };
-
-  const selectedCategory    = categories[selectedCategoryIndex];
-  const selectedSubcategory = selectedCategory?.subcategories?.[selectedSubcategoryIndex];
-
-  const allProducts = selectedSubcategory?.products || [];
-  const products    = searchQuery
-    ? allProducts.filter(p =>
-        p.product_name?.toLowerCase().includes(searchQuery.toLowerCase())
-      )
-    : allProducts;
-
-  /**
-   * Match nutrition data for a product.
-   * Supports two JSON formats:
-   *   1. API format   → { imagepath, foodNutrients, ... }
-   *   2. Scraper format → { Name, Kcal, Protein, Fat, Carbohydrates }
-   */
-  const getNutritionForProduct = (imageUrl, productName) => {
-    // 1️⃣ Try imagepath match (staticapis format)
-    const relative = imageUrl?.replace('https://staticapis.pragament.com/', '');
-    const byImage  = nutritionData.find(n => n.imagepath === relative);
-    if (byImage) return byImage;
-
-    // 2️⃣ Try name match (Selenium scraper format: "Name" field)
-    if (productName) {
-      const nameLower = productName.toLowerCase().replace(/[^a-z0-9]/g, '');
-      return nutritionData.find(n => {
-        const scraped = (n.Name || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-        return scraped && scraped.includes(nameLower.slice(0, 6));
-      });
-    }
-    return undefined;
-  };
-
-
-  // ── Loading ────────────────────────────────────────────────────────────────
-  if (loading) {
+// Circular Pie Chart Component using react-native-svg
+const CircularPieChart = ({ size = 40, protein = 0, fat = 0, carbs = 0 }) => {
+  const total = protein + fat + carbs;
+  if (total === 0) {
     return (
-      <View style={styles.container}>
-        <View style={styles.header}>
-          <Text style={styles.headerTitle}>🌿 FreshMarket</Text>
-          <Text style={styles.headerSubtitle}>Fresh picks, every day</Text>
-        </View>
-        <View style={styles.skeletonGrid}>
-          {[...Array(6)].map((_, i) => <SkeletonCard key={i} />)}
-        </View>
-      </View>
+      <Svg width={size} height={size} viewBox="0 0 40 40">
+        <Circle cx="20" cy="20" r="20" fill="#E2E8F0" />
+      </Svg>
     );
   }
 
-  // ── Render ─────────────────────────────────────────────────────────────────
+  // Convert to proportions
+  const p = protein / total;
+  const f = fat / total;
+  const c = carbs / total;
+
+  // Colors matching the screenshot (Green = Protein, Orange = Fat, Pink = Carbs)
+  const proteinColor = '#4CAF50'; 
+  const fatColor = '#FF9800';     
+  const carbsColor = '#E91E63';   
+
+  if (p > 0.99) return <Svg width={size} height={size} viewBox="0 0 40 40"><Circle cx="20" cy="20" r="20" fill={proteinColor} /></Svg>;
+  if (f > 0.99) return <Svg width={size} height={size} viewBox="0 0 40 40"><Circle cx="20" cy="20" r="20" fill={fatColor} /></Svg>;
+  if (c > 0.99) return <Svg width={size} height={size} viewBox="0 0 40 40"><Circle cx="20" cy="20" r="20" fill={carbsColor} /></Svg>;
+
+  const radius = 20;
+  const cx = 20;
+  const cy = 20;
+
+  const getCoordinates = (percent) => {
+    const angle = percent * 2 * Math.PI - Math.PI / 2;
+    const x = cx + radius * Math.cos(angle);
+    const y = cy + radius * Math.sin(angle);
+    return { x, y };
+  };
+
+  const pStart = getCoordinates(0);
+  const pEnd = getCoordinates(p);
+  const pPath = `M ${cx} ${cy} L ${pStart.x} ${pStart.y} A ${radius} ${radius} 0 ${p > 0.5 ? 1 : 0} 1 ${pEnd.x} ${pEnd.y} Z`;
+
+  const fStart = pEnd;
+  const fEnd = getCoordinates(p + f);
+  const fPath = `M ${cx} ${cy} L ${fStart.x} ${fStart.y} A ${radius} ${radius} 0 ${f > 0.5 ? 1 : 0} 1 ${fEnd.x} ${fEnd.y} Z`;
+
+  const cStart = fEnd;
+  const cEnd = getCoordinates(1.0);
+  const cPath = `M ${cx} ${cy} L ${cStart.x} ${cStart.y} A ${radius} ${radius} 0 ${c > 0.5 ? 1 : 0} 1 ${cEnd.x} ${cEnd.y} Z`;
+
   return (
-    <View style={styles.container}>
-      {/* ── Header ── */}
-      <View style={styles.header}>
-        <View style={styles.headerTop}>
-          <View>
-            <Text style={styles.headerTitle}>🌿 FreshMarket</Text>
-            <Text style={styles.headerSubtitle}>Fresh picks, every day</Text>
+    <Svg width={size} height={size} viewBox="0 0 40 40">
+      {p > 0 && <Path d={pPath} fill={proteinColor} />}
+      {f > 0 && <Path d={fPath} fill={fatColor} />}
+      {c > 0 && <Path d={cPath} fill={carbsColor} />}
+    </Svg>
+  );
+};
+
+const HomeScreen = () => {
+  const navigation = useNavigation();
+  const [selectedCategory, setSelectedCategory] = useState('fruits'); // 'fruits' or 'vegetables'
+  const [searchQuery, setSearchQuery] = useState('');
+
+  const currentData = selectedCategory === 'fruits' 
+    ? nutritionDetailed.fruits 
+    : nutritionDetailed.vegetables;
+
+  const filteredData = currentData.filter(item => 
+    item.name?.toLowerCase().includes(searchQuery.toLowerCase())
+  );
+
+  const formatName = (rawName) => {
+    return (rawName || '')
+      .replace(' - ', ' • ')
+      .replace(' · ', ' • ')
+      .replace(' -', ' •')
+      .replace('- ', '• ');
+  };
+
+  const renderItem = ({ item }) => {
+    const { name, kcal_per_100g, macros, image_url } = item;
+    
+    // Parse macros or default to 0
+    const protein = macros?.protein_pct ?? 0;
+    const fat = macros?.fat_pct ?? 0;
+    const carbs = macros?.carbs_pct ?? 0;
+
+    return (
+      <TouchableOpacity
+        style={styles.itemRow}
+        onPress={() => navigation.navigate('ProductDetail', { product: item })}
+        activeOpacity={0.7}
+      >
+        <View style={styles.leftContainer}>
+          <Image
+            source={{ uri: image_url || 'https://via.placeholder.com/60' }}
+            style={styles.productImage}
+            resizeMode="cover"
+          />
+          <View style={styles.nameContainer}>
+            <Text style={styles.productName} numberOfLines={2}>
+              {formatName(name)}
+            </Text>
+            <Text style={styles.kcalText}>{kcal_per_100g} kcal</Text>
           </View>
         </View>
+        <View style={styles.rightContainer}>
+          <CircularPieChart
+            protein={protein}
+            fat={fat}
+            carbs={carbs}
+            size={40}
+          />
+        </View>
+      </TouchableOpacity>
+    );
+  };
 
-        {/* Search bar */}
+  return (
+    <View style={styles.container}>
+      {/* Header */}
+      <View style={styles.header}>
+        <View style={styles.headerTop}>
+          <Text style={styles.headerTitle}>🌿 FreshMarket</Text>
+          <Text style={styles.headerSubtitle}>Pure Happyforks Nutrition</Text>
+        </View>
+
+        {/* Search */}
         <View style={styles.searchContainer}>
           <Text style={styles.searchIcon}>🔍</Text>
           <TextInput
             style={styles.searchInput}
-            placeholder="Search fruits, vegetables…"
+            placeholder="Search raw fruits, vegetables..."
             placeholderTextColor="#A5D6A7"
             value={searchQuery}
             onChangeText={setSearchQuery}
             returnKeyType="search"
+            autoCorrect={false}
           />
           {searchQuery.length > 0 && (
             <TouchableOpacity onPress={() => setSearchQuery('')}>
@@ -172,119 +159,63 @@ const HomeScreen = () => {
           )}
         </View>
 
-        {/* Category tabs */}
+        {/* Categories Tabs */}
         <ScrollView
           horizontal
           showsHorizontalScrollIndicator={false}
           style={styles.categoryBar}
           contentContainerStyle={styles.categoryBarContent}
         >
-          {categories.map((cat, index) => (
-            <TouchableOpacity
-              key={cat.category_id + '-' + index}
-              onLayout={e => {
-                tabWidths[index] = {
-                  x: e.nativeEvent.layout.x,
-                  width: e.nativeEvent.layout.width,
-                };
-              }}
-              onPress={() => {
-                const tab = tabWidths[index];
-                handleCategorySelect(index, tab?.x ?? 0, tab?.width ?? 80);
-              }}
+          <TouchableOpacity
+            style={[
+              styles.categoryTab,
+              selectedCategory === 'fruits' && styles.categoryTabActive,
+            ]}
+            onPress={() => setSelectedCategory('fruits')}
+          >
+            <Text
               style={[
-                styles.categoryTab,
-                selectedCategoryIndex === index && styles.categoryTabActive,
+                styles.categoryTabText,
+                selectedCategory === 'fruits' && styles.categoryTabTextActive,
               ]}
             >
-              <Text
-                style={[
-                  styles.categoryTabText,
-                  selectedCategoryIndex === index && styles.categoryTabTextActive,
-                ]}
-              >
-                {cat.category}
-              </Text>
-            </TouchableOpacity>
-          ))}
+              Fruits
+            </Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            style={[
+              styles.categoryTab,
+              selectedCategory === 'vegetables' && styles.categoryTabActive,
+            ]}
+            onPress={() => setSelectedCategory('vegetables')}
+          >
+            <Text
+              style={[
+                styles.categoryTabText,
+                selectedCategory === 'vegetables' && styles.categoryTabTextActive,
+              ]}
+            >
+              Vegetables
+            </Text>
+          </TouchableOpacity>
         </ScrollView>
       </View>
 
-      {/* ── Body: Subcategory sidebar + Products ── */}
-      <View style={styles.body}>
-        {/* Subcategory sidebar */}
-        <View style={styles.sidebar}>
-          <FlatList
-            data={selectedCategory?.subcategories || []}
-            keyExtractor={(item, i) => item.subcategory_id + '-' + i}
-            showsVerticalScrollIndicator={false}
-            renderItem={({ item, index }) => {
-              const isSelected = selectedSubcategoryIndex === index;
-              return (
-                <TouchableOpacity
-                  onPress={() => setSelectedSubcategoryIndex(index)}
-                  style={[styles.subcategoryItem, isSelected && styles.subcategoryItemActive]}
-                >
-                  {isSelected && <View style={styles.subcategoryIndicator} />}
-                  <Text
-                    style={[
-                      styles.subcategoryText,
-                      isSelected && styles.subcategoryTextActive,
-                    ]}
-                    numberOfLines={3}
-                  >
-                    {item.subcategory}
-                  </Text>
-                </TouchableOpacity>
-              );
-            }}
-          />
-        </View>
-
-        {/* Product grid */}
-        <View style={styles.productGrid}>
-          {products.length === 0 ? (
-            <View style={styles.emptyState}>
-              <Text style={styles.emptyIcon}>🛒</Text>
-              <Text style={styles.emptyText}>
-                {searchQuery ? 'No results found' : 'No products here'}
-              </Text>
-            </View>
-          ) : (
-            <FlatList
-              data={products}
-              numColumns={2}
-              keyExtractor={(item, i) => item.product_id + '-' + i}
-              columnWrapperStyle={styles.productRow}
-              showsVerticalScrollIndicator={false}
-              refreshControl={
-                <RefreshControl
-                  refreshing={refreshing}
-                  onRefresh={onRefresh}
-                  tintColor="#4CAF50"
-                  colors={['#4CAF50']}
-                />
-              }
-              renderItem={({ item }) => {
-                const fullImageUrl = `https://staticapis.pragament.com/${item.image_url}`;
-                const nutrition    = getNutritionForProduct(fullImageUrl, item.product_name);
-                return (
-                  <ProductCard
-                    product={{ ...item, image_url: fullImageUrl }}
-                    nutrition={nutrition}
-                    onPress={() =>
-                      navigation.navigate('ProductDetail', {
-                        product: { ...item, image_url: fullImageUrl },
-                        nutrition,
-                      })
-                    }
-                  />
-                );
-              }}
-            />
-          )}
-        </View>
-      </View>
+      {/* Product List */}
+      <FlatList
+        data={filteredData}
+        keyExtractor={(item) => (item.id || item.name) + ''}
+        renderItem={renderItem}
+        contentContainerStyle={styles.listContainer}
+        showsVerticalScrollIndicator={false}
+        ListEmptyComponent={
+          <View style={styles.emptyState}>
+            <Text style={styles.emptyIcon}>🔍</Text>
+            <Text style={styles.emptyText}>No items found</Text>
+          </View>
+        }
+      />
     </View>
   );
 };
