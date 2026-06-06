@@ -1,14 +1,13 @@
 // App.js
 import React from 'react';
-import { SafeAreaView, StatusBar } from 'react-native';
-import HomeScreen from './screens/HomeScreen';
+import { StatusBar } from 'react-native';
+import Navigation from './Navigation';
 
 export default function App() {
   return (
-    <SafeAreaView style={{ flex: 1 }}>
-      <StatusBar barStyle="dark-content" />
-      <HomeScreen />
-    </SafeAreaView>
+    <>
+      <StatusBar barStyle="light-content" backgroundColor="#1B5E20" />
+      <Navigation />
+    </>
   );
 }
-

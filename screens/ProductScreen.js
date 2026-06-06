@@ -1,138 +1,124 @@
-import React, { useState } from 'react';
+// screens/ProductScreen.js  —  Product card used in the listing grid
+import React, { useRef } from 'react';
 import {
   View,
   Text,
   Image,
   TouchableOpacity,
-  Modal,
-  ScrollView,
+  Animated,
+  Dimensions,
 } from 'react-native';
 import styles from './ProductScreen.styles';
-import Icon from 'react-native-vector-icons/MaterialIcons'; 
 
-const ProductScreen = ({ product, nutrition }) => {
-  const { product_name, price, description, image_url, measurement } = product;
-  const [modalVisible, setModalVisible] = useState(false);
-  const [dropdownVisible, setDropdownVisible] = useState(false);
-  const [selectedUnit, setSelectedUnit] = useState('G'); 
+const { width } = Dimensions.get('window');
+const SIDEBAR_WIDTH = 90;
+const CARD_WIDTH    = (width - SIDEBAR_WIDTH - 36) / 2;
 
-  const measurementValue = measurement ? measurement.value : 'N/A';
-  const measurementUnit = measurement ? measurement.unit : '';
-  const finalUrl = encodeURI(image_url);
-
-  const nutrientsByUnit =
-    nutrition?.foodNutrients?.reduce((acc, nutrient) => {
-      if (!acc[nutrient.unitName]) acc[nutrient.unitName] = [];
-      acc[nutrient.unitName].push(nutrient);
-      return acc;
-    }, {}) || {};
-
-  const availableUnits = Object.keys(nutrientsByUnit);
-
-  const validUnits = ['G', 'MG', 'UG', 'KCAL'];
-  const filteredUnits = availableUnits.filter(unit => validUnits.includes(unit));
-
-  const validSelectedUnit = filteredUnits.includes(selectedUnit) ? selectedUnit : 'G';
-
+// Macro bar component
+const MacroBar = ({ label, pct, color }) => {
+  if (pct == null) return null;
   return (
-    <View style={styles.card}>
-      <Image
-        source={{ uri: finalUrl }}
-        style={styles.image}
-        onError={() => console.warn('Image failed to load:', finalUrl)}
-      />
-      <Text style={styles.productName} numberOfLines={2}>
-        {product_name}
-      </Text>
-      <Text style={styles.productPrice}>₹{price}</Text>
-      <Text style={styles.productDescription} numberOfLines={2}>
-        {description}
-      </Text>
-      <Text style={styles.productMeasurement}>
-        {measurementValue} {measurementUnit}
-      </Text>
-
-      <TouchableOpacity style={styles.viewNutritionButtonContainer} onPress={() => setModalVisible(true)}>
-        <Text style={styles.viewNutritionButton}>View Nutrition Details</Text>
-      </TouchableOpacity>
-
-      {/* Modal */}
-      <Modal
-        visible={modalVisible}
-        animationType="slide"
-        transparent={false}
-        onRequestClose={() => {
-          setModalVisible(false);
-          setDropdownVisible(false);
-        }}
-      >
-        <View style={styles.modalContainer}>
-          <Text style={styles.modalTitle}>{product_name}</Text>
-
-          {filteredUnits.length === 0 ? (
-            <Text style={{ textAlign: 'center', color: '#999', marginTop: 20 }}>
-              No supported units or nutrition information available.
-            </Text>
-          ) : (
-            
-            <View style={styles.dropdownContainer}>
-              <TouchableOpacity
-                style={styles.dropdownButton}
-                onPress={() => setDropdownVisible(!dropdownVisible)}
-              >
-                <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', flex: 1 }}>
-                  <Text style={styles.dropdownButtonText}>{validSelectedUnit}</Text>
-                  <Icon name="arrow-drop-down" size={24} color="#555" />
-                </View>
-              </TouchableOpacity>
-
-              {dropdownVisible && filteredUnits.length > 0 && (
-                <View style={styles.dropdownList}>
-                  {filteredUnits.map(unit => (
-                    <TouchableOpacity
-                      key={unit}
-                      style={styles.dropdownItem}
-                      onPress={() => {
-                        setSelectedUnit(unit);
-                        setDropdownVisible(false); 
-                      }}
-                    >
-                      <Text style={styles.dropdownItemText}>{unit}</Text>
-                    </TouchableOpacity>
-                  ))}
-                </View>
-              )}
-            </View>
-          )}
-
-          {/* Nutrient list */}
-          <ScrollView contentContainerStyle={styles.modalContent}>
-            {filteredUnits.length > 0 && nutrientsByUnit[validSelectedUnit]?.length > 0 ? (
-              nutrientsByUnit[validSelectedUnit].map(n => (
-                <Text key={n.nutrientId} style={styles.nutrientText}>
-                  {n.nutrientName}: {n.value} {n.unitName}
-                </Text>
-              ))
-            ) : (
-              <Text style={{ textAlign: 'center', color: '#999' }}>
-                No nutrients available for {validSelectedUnit}.
-              </Text>
-            )}
-          </ScrollView>
-
-          <TouchableOpacity
-            onPress={() => {
-              setModalVisible(false);
-              setDropdownVisible(false);
-            }}
-            style={styles.closeButton}
-          >
-            <Text style={styles.closeButtonText}>Close</Text>
-          </TouchableOpacity>
-        </View>
-      </Modal>
+    <View style={styles.macroRow}>
+      <Text style={styles.macroLabel}>{label}</Text>
+      <View style={styles.macroBarBg}>
+        <View style={[styles.macroBarFill, { width: `${Math.min(pct, 100)}%`, backgroundColor: color }]} />
+      </View>
+      <Text style={styles.macroPct}>{pct}%</Text>
     </View>
   );
 };
 
-export default ProductScreen;
+const ProductCard = ({ product, nutrition, onPress }) => {
+  const { product_name, price, image_url, measurement } = product;
+
+  const scale = useRef(new Animated.Value(1)).current;
+
+  const handlePressIn  = () =>
+    Animated.spring(scale, { toValue: 0.97, useNativeDriver: true, speed: 30 }).start();
+  const handlePressOut = () =>
+    Animated.spring(scale, { toValue: 1,    useNativeDriver: true, speed: 20 }).start();
+
+  const finalUrl = encodeURI(image_url || '');
+
+  /**
+   * Normalise nutrition from two possible formats:
+   *   • API format:     { kcal_per_100g, macros: { protein_pct, fat_pct, carbs_pct } }
+   *   • Scraper format: { Kcal: "52", Protein: "2%", Fat: "3%", Carbohydrates: "96%" }
+   */
+  const parsePct = (val) => {
+    if (val == null) return null;
+    if (typeof val === 'number') return val;
+    const n = parseInt(String(val).replace('%', ''), 10);
+    return isNaN(n) ? null : n;
+  };
+
+  const kcal       = nutrition?.kcal_per_100g
+                   ?? (nutrition?.Kcal != null && nutrition.Kcal !== 'N/A'
+                       ? parseInt(nutrition.Kcal, 10) : null);
+  const proteinPct = parsePct(nutrition?.macros?.protein_pct ?? nutrition?.Protein);
+  const fatPct     = parsePct(nutrition?.macros?.fat_pct     ?? nutrition?.Fat);
+  const carbsPct   = parsePct(nutrition?.macros?.carbs_pct   ?? nutrition?.Carbohydrates);
+
+  // Measurement label
+  const measLabel = measurement
+    ? `${measurement.value} ${measurement.unit}`
+    : '';
+
+  return (
+    <Animated.View style={[styles.cardWrapper, { transform: [{ scale }] }]}>
+      <TouchableOpacity
+        style={styles.card}
+        onPress={onPress}
+        onPressIn={handlePressIn}
+        onPressOut={handlePressOut}
+        activeOpacity={1}
+      >
+        {/* Product image */}
+        <View style={styles.imageContainer}>
+          <Image
+            source={{ uri: finalUrl }}
+            style={styles.image}
+            resizeMode="cover"
+            onError={() => {}}
+          />
+          {/* Kcal badge */}
+          {kcal != null && (
+            <View style={styles.kcalBadge}>
+              <Text style={styles.kcalText}>{kcal} kcal</Text>
+            </View>
+          )}
+        </View>
+
+        {/* Product info */}
+        <View style={styles.info}>
+          <Text style={styles.productName} numberOfLines={2}>
+            {product_name}
+          </Text>
+
+          <View style={styles.priceRow}>
+            <Text style={styles.price}>₹{price}</Text>
+            {measLabel ? (
+              <Text style={styles.measurement}>{measLabel}</Text>
+            ) : null}
+          </View>
+
+          {/* Macro bars */}
+          {(proteinPct != null || fatPct != null || carbsPct != null) && (
+            <View style={styles.macrosContainer}>
+              <MacroBar label="P"  pct={proteinPct} color="#4CAF50" />
+              <MacroBar label="F"  pct={fatPct}     color="#FF8F00" />
+              <MacroBar label="C"  pct={carbsPct}   color="#2196F3" />
+            </View>
+          )}
+
+          {/* CTA */}
+          <TouchableOpacity style={styles.detailBtn} onPress={onPress}>
+            <Text style={styles.detailBtnText}>View Details →</Text>
+          </TouchableOpacity>
+        </View>
+      </TouchableOpacity>
+    </Animated.View>
+  );
+};
+
+export default ProductCard;
