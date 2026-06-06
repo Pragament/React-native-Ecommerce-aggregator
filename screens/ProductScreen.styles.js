@@ -1,111 +1,125 @@
-import { StyleSheet } from 'react-native';
+// screens/ProductScreen.styles.js  —  Card styles for the product grid
+import { StyleSheet, Dimensions } from 'react-native';
+
+const { width } = Dimensions.get('window');
+const SIDEBAR_WIDTH = 90;
+const CARD_WIDTH    = (width - SIDEBAR_WIDTH - 36) / 2;
+
 export default StyleSheet.create({
+  // ── Wrapper with shadow ─────────────────────────────────────────────────────
+  cardWrapper: {
+    width: CARD_WIDTH,
+    marginBottom: 10,
+  },
   card: {
-    width: '48%',
-    backgroundColor: '#fff',
-    borderRadius: 8,
-    padding: 10,
-    marginBottom: 12,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 14,
+    overflow: 'hidden',
+    elevation: 4,
+    shadowColor: '#2E7D32',
+    shadowOffset: { width: 0, height: 3 },
+    shadowOpacity: 0.12,
+    shadowRadius: 6,
+  },
+
+  // ── Image area ──────────────────────────────────────────────────────────────
+  imageContainer: {
+    position: 'relative',
   },
   image: {
     width: '100%',
     height: 100,
+    backgroundColor: '#F1F8E9',
+  },
+  kcalBadge: {
+    position: 'absolute',
+    bottom: 6,
+    right: 6,
+    backgroundColor: 'rgba(27,94,32,0.85)',
     borderRadius: 8,
+    paddingHorizontal: 6,
+    paddingVertical: 2,
+  },
+  kcalText: {
+    color: '#FFFFFF',
+    fontSize: 9,
+    fontWeight: '700',
+    letterSpacing: 0.3,
+  },
+
+  // ── Info section ───────────────────────────────────────────────────────────
+  info: {
+    padding: 8,
   },
   productName: {
-    fontWeight: 'bold',
-    fontSize: 14,
-    marginVertical: 4,
-  },
-  productPrice: {
-    color: 'green',
-    fontSize: 13,
-  },
-  productDescription: {
     fontSize: 12,
-    color: '#555',
+    fontWeight: '700',
+    color: '#1B5E20',
+    lineHeight: 16,
+    marginBottom: 4,
   },
-  productMeasurement: {
-    fontSize: 12,
-    color: '#777',
-  },
-  viewNutritionButtonContainer: {
-    backgroundColor: '#fafafa', 
-    borderRadius: 4,            
-    paddingVertical: 5,
-    paddingHorizontal: 12,      
-    alignSelf: 'flex-start',    
-    marginTop: 8,
-    borderWidth: 1,
-    borderColor: '#e0e0e0',     
-    shadowColor: '#000',        
-    shadowOffset: { width: 0, height: 1 },
-    shadowOpacity: 0.05,
-    shadowRadius: 2,
-    elevation: 1,               
-  },
-  viewNutritionButton: {
-    color: '#444',              
-    fontWeight: '600',
-    fontSize: 12,
-  },
-  
-  modalContainer: {
-    flex: 1,
-    padding: 20,
-    backgroundColor: '#fff',
-  },
-  modalTitle: {
-    fontSize: 18,
-    fontWeight: 'bold',
-    marginBottom: 12,
-  },
-  dropdownContainer: {
-    marginBottom: 12,
-  },
-  dropdownButton: {
-    borderWidth: 1,
-    borderColor: '#ccc',
-    borderRadius: 4,
-    padding: 10,
-    backgroundColor: '#f0f0f0',
+  priceRow: {
     flexDirection: 'row',
+    alignItems: 'center',
     justifyContent: 'space-between',
-    alignItems: 'center',
+    marginBottom: 6,
   },
-  dropdownButtonText: {
+  price: {
     fontSize: 14,
+    fontWeight: '800',
+    color: '#2E7D32',
+  },
+  measurement: {
+    fontSize: 10,
+    color: '#9E9E9E',
+  },
+
+  // ── Macro bars ─────────────────────────────────────────────────────────────
+  macrosContainer: {
+    marginBottom: 8,
+  },
+  macroRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 3,
+  },
+  macroLabel: {
+    fontSize: 8,
+    fontWeight: '700',
+    color: '#757575',
+    width: 12,
+    marginRight: 4,
+  },
+  macroBarBg: {
     flex: 1,
+    height: 5,
+    backgroundColor: '#E0E0E0',
+    borderRadius: 3,
+    overflow: 'hidden',
   },
-  dropdownList: {
-    borderWidth: 1,
-    borderColor: '#ccc',
-    borderRadius: 4,
-    backgroundColor: '#fff',
-    marginTop: 4,
+  macroBarFill: {
+    height: '100%',
+    borderRadius: 3,
   },
-  dropdownItem: {
-    padding: 10,
+  macroPct: {
+    fontSize: 8,
+    color: '#757575',
+    width: 24,
+    textAlign: 'right',
+    marginLeft: 4,
   },
-  dropdownItemText: {
-    fontSize: 14,
-  },
-  closeButton: {
-    marginTop: 20,
-    padding: 12,
-    backgroundColor: '#007bff',
+
+  // ── CTA Button ─────────────────────────────────────────────────────────────
+  detailBtn: {
+    backgroundColor: '#E8F5E9',
     borderRadius: 8,
+    paddingVertical: 5,
     alignItems: 'center',
   },
-  closeButtonText: {
-    color: '#fff',
-    fontWeight: 'bold',
-  },
-  modalContent: {
-    paddingBottom: 20,
-  },
-  nutrientText: {
-    fontSize: 14,
-    marginVertical: 2,
+  detailBtnText: {
+    fontSize: 10,
+    fontWeight: '700',
+    color: '#2E7D32',
+    letterSpacing: 0.3,
   },
 });

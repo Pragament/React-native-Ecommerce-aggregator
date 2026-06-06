@@ -1,0 +1,2898 @@
+{
+  "fruits": [
+    {
+      "id": 1823,
+      "name": "Abiyuch - raw",
+      "kcal_per_100g": 69,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 1,
+        "carbs_pct": 92
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/abiyuch/1823"
+    },
+    {
+      "id": 1080,
+      "name": "Acerola - (west indian cherry) - raw",
+      "kcal_per_100g": 32,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 8,
+        "carbs_pct": 88
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/41.jpg",
+      "detail_url": "https://happyforks.com/food/acerola/1080"
+    },
+    {
+      "id": 978,
+      "name": "Acerola juice - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 11,
+        "carbs_pct": 83
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/acerola-juice/978"
+    },
+    {
+      "id": 3259,
+      "name": "Apples - raw - with skin",
+      "kcal_per_100g": 52,
+      "macros": {
+        "protein_pct": 2,
+        "fat_pct": 3,
+        "carbs_pct": 96
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/42.jpg",
+      "detail_url": "https://happyforks.com/food/apples/3259"
+    },
+    {
+      "id": 6783,
+      "name": "Apricots - raw",
+      "kcal_per_100g": 48,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 7,
+        "carbs_pct": 83
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/45.jpg",
+      "detail_url": "https://happyforks.com/food/apricots/6783"
+    },
+    {
+      "id": 5399,
+      "name": "Avocados - raw - all commercial varieties",
+      "kcal_per_100g": 160,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 77,
+        "carbs_pct": 19
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/46.jpg",
+      "detail_url": "https://happyforks.com/food/avocados/5399"
+    },
+    {
+      "id": 1362,
+      "name": "Bananas - raw",
+      "kcal_per_100g": 89,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 3,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/47.jpg",
+      "detail_url": "https://happyforks.com/food/bananas/1362"
+    },
+    {
+      "id": 5846,
+      "name": "Blackberries - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 9,
+        "carbs_pct": 80
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/48.jpg",
+      "detail_url": "https://happyforks.com/food/blackberries/5846"
+    },
+    {
+      "id": 1350,
+      "name": "Blueberries - raw",
+      "kcal_per_100g": 57,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 5,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/50.jpg",
+      "detail_url": "https://happyforks.com/food/blueberries/1350"
+    },
+    {
+      "id": 6176,
+      "name": "Breadfruit - raw",
+      "kcal_per_100g": 103,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 2,
+        "carbs_pct": 95
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/52.jpg",
+      "detail_url": "https://happyforks.com/food/breadfruit/6176"
+    },
+    {
+      "id": 1319,
+      "name": "Carambola - (starfruit) - raw",
+      "kcal_per_100g": 31,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 9,
+        "carbs_pct": 79
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/53.jpg",
+      "detail_url": "https://happyforks.com/food/carambola/1319"
+    },
+    {
+      "id": 2916,
+      "name": "Carissa - (natal-plum) - raw",
+      "kcal_per_100g": 62,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 18,
+        "carbs_pct": 80
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/54.jpg",
+      "detail_url": "https://happyforks.com/food/carissa/2916"
+    },
+    {
+      "id": 4668,
+      "name": "Cherimoya - raw",
+      "kcal_per_100g": 75,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 8,
+        "carbs_pct": 85
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/55.jpg",
+      "detail_url": "https://happyforks.com/food/cherimoya/4668"
+    },
+    {
+      "id": 7173,
+      "name": "Cherries - sweet - raw",
+      "kcal_per_100g": 63,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 3,
+        "carbs_pct": 92
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/56.jpg",
+      "detail_url": "https://happyforks.com/food/cherries/7173"
+    },
+    {
+      "id": 5787,
+      "name": "Clementines - raw",
+      "kcal_per_100g": 47,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 3,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/123.jpg",
+      "detail_url": "https://happyforks.com/food/clementines/5787"
+    },
+    {
+      "id": 214,
+      "name": "Crabapples - raw",
+      "kcal_per_100g": 76,
+      "macros": {
+        "protein_pct": 2,
+        "fat_pct": 3,
+        "carbs_pct": 95
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/57.jpg",
+      "detail_url": "https://happyforks.com/food/crabapples/214"
+    },
+    {
+      "id": 3044,
+      "name": "Cranberries - raw",
+      "kcal_per_100g": 46,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 2,
+        "carbs_pct": 95
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/58.jpg",
+      "detail_url": "https://happyforks.com/food/cranberries/3044"
+    },
+    {
+      "id": 6407,
+      "name": "Currants - red and white - raw",
+      "kcal_per_100g": 56,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 3,
+        "carbs_pct": 89
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/60.jpg",
+      "detail_url": "https://happyforks.com/food/currants/6407"
+    },
+    {
+      "id": 2426,
+      "name": "Custard-apple - (bullock's-heart) - raw",
+      "kcal_per_100g": 101,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 5,
+        "carbs_pct": 89
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/61.jpg",
+      "detail_url": "https://happyforks.com/food/custard-apple/2426"
+    },
+    {
+      "id": 576,
+      "name": "Elderberries - raw",
+      "kcal_per_100g": 73,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 6,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/63.jpg",
+      "detail_url": "https://happyforks.com/food/elderberries/576"
+    },
+    {
+      "id": 4461,
+      "name": "Feijoa - raw",
+      "kcal_per_100g": 61,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 6,
+        "carbs_pct": 90
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/120.jpg",
+      "detail_url": "https://happyforks.com/food/feijoa/4461"
+    },
+    {
+      "id": 1532,
+      "name": "Figs - raw",
+      "kcal_per_100g": 74,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 3,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/64.jpg",
+      "detail_url": "https://happyforks.com/food/figs/1532"
+    },
+    {
+      "id": 7703,
+      "name": "Gooseberries - raw",
+      "kcal_per_100g": 44,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 11,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/67.jpg",
+      "detail_url": "https://happyforks.com/food/gooseberries/7703"
+    },
+    {
+      "id": 8960,
+      "name": "Grapefruit and orange sections - raw",
+      "kcal_per_100g": 39,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 2,
+        "carbs_pct": 91
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/grapefruit-orange/8960"
+    },
+    {
+      "id": 3827,
+      "name": "Grapefruit juice - white - raw",
+      "kcal_per_100g": 39,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 2,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/69.jpg",
+      "detail_url": "https://happyforks.com/food/grapefruit-juice/3827"
+    },
+    {
+      "id": 5510,
+      "name": "Grapefruit - raw - pink and red - all areas",
+      "kcal_per_100g": 42,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 3,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/68.jpg",
+      "detail_url": "https://happyforks.com/food/grapefruit/5510"
+    },
+    {
+      "id": 1421,
+      "name": "Grapes - red or green (European type, such as Thompson seedless) - raw",
+      "kcal_per_100g": 69,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 2,
+        "carbs_pct": 95
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/70.jpg",
+      "detail_url": "https://happyforks.com/food/grapes/1421"
+    },
+    {
+      "id": 4666,
+      "name": "Groundcherries - (cape-gooseberries or poha) - raw",
+      "kcal_per_100g": 53,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 11,
+        "carbs_pct": 77
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/72.jpg",
+      "detail_url": "https://happyforks.com/food/groundcherries/4666"
+    },
+    {
+      "id": 2520,
+      "name": "Guavas - common - raw",
+      "kcal_per_100g": 68,
+      "macros": {
+        "protein_pct": 13,
+        "fat_pct": 12,
+        "carbs_pct": 76
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/471.jpg",
+      "detail_url": "https://happyforks.com/food/guavas/2520"
+    },
+    {
+      "id": 4318,
+      "name": "Jackfruit - raw",
+      "kcal_per_100g": 95,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 6,
+        "carbs_pct": 88
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/73.jpg",
+      "detail_url": "https://happyforks.com/food/jackfruit/4318"
+    },
+    {
+      "id": 640,
+      "name": "Java-plum - (jambolan) - raw",
+      "kcal_per_100g": 60,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 3,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/74.jpg",
+      "detail_url": "https://happyforks.com/food/java-plum/640"
+    },
+    {
+      "id": 1005,
+      "name": "Jujube - raw",
+      "kcal_per_100g": 79,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 2,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/75.jpg",
+      "detail_url": "https://happyforks.com/food/jujube/1005"
+    },
+    {
+      "id": 5796,
+      "name": "Kiwifruit - gold - raw",
+      "kcal_per_100g": 60,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 8,
+        "carbs_pct": 85
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/76.jpg",
+      "detail_url": "https://happyforks.com/food/kiwifruit/5796"
+    },
+    {
+      "id": 4081,
+      "name": "Kiwifruit - green - raw",
+      "kcal_per_100g": 61,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 7,
+        "carbs_pct": 87
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/76.jpg",
+      "detail_url": "https://happyforks.com/food/kiwifruit/4081"
+    },
+    {
+      "id": 3258,
+      "name": "Kumquats - raw",
+      "kcal_per_100g": 71,
+      "macros": {
+        "protein_pct": 9,
+        "fat_pct": 10,
+        "carbs_pct": 81
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/77.jpg",
+      "detail_url": "https://happyforks.com/food/kumquats/3258"
+    },
+    {
+      "id": 219,
+      "name": "Lemon juice - raw",
+      "kcal_per_100g": 22,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 9,
+        "carbs_pct": 85
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/79.jpg",
+      "detail_url": "https://happyforks.com/food/lemon-juice/219"
+    },
+    {
+      "id": 6910,
+      "name": "Lemon peel - raw",
+      "kcal_per_100g": 47,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 4,
+        "carbs_pct": 88
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/lemon-peel/6910"
+    },
+    {
+      "id": 258,
+      "name": "Lemons - raw - without peel",
+      "kcal_per_100g": 29,
+      "macros": {
+        "protein_pct": 13,
+        "fat_pct": 9,
+        "carbs_pct": 79
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/78.jpg",
+      "detail_url": "https://happyforks.com/food/lemons/258"
+    },
+    {
+      "id": 2491,
+      "name": "Lime juice - raw",
+      "kcal_per_100g": 25,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 2,
+        "carbs_pct": 92
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/81.jpg",
+      "detail_url": "https://happyforks.com/food/lime-juice/2491"
+    },
+    {
+      "id": 7776,
+      "name": "Limes - raw",
+      "kcal_per_100g": 30,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 6,
+        "carbs_pct": 87
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/80.jpg",
+      "detail_url": "https://happyforks.com/food/limes/7776"
+    },
+    {
+      "id": 717,
+      "name": "Litchis - raw",
+      "kcal_per_100g": 66,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 6,
+        "carbs_pct": 90
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/82.jpg",
+      "detail_url": "https://happyforks.com/food/litchis/717"
+    },
+    {
+      "id": 2001,
+      "name": "Longans - raw",
+      "kcal_per_100g": 60,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 1,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/83.jpg",
+      "detail_url": "https://happyforks.com/food/longans/2001"
+    },
+    {
+      "id": 3173,
+      "name": "Loquats - raw",
+      "kcal_per_100g": 47,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 4,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/84.jpg",
+      "detail_url": "https://happyforks.com/food/loquats/3173"
+    },
+    {
+      "id": 4033,
+      "name": "Mammy-apple - (mamey) - raw",
+      "kcal_per_100g": 51,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 8,
+        "carbs_pct": 88
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/mammy-apple/4033"
+    },
+    {
+      "id": 927,
+      "name": "Mangos - raw",
+      "kcal_per_100g": 60,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 5,
+        "carbs_pct": 90
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/85.jpg",
+      "detail_url": "https://happyforks.com/food/mangos/927"
+    },
+    {
+      "id": 5308,
+      "name": "Melons - cantaloupe - raw",
+      "kcal_per_100g": 34,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 5,
+        "carbs_pct": 87
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/474.jpg",
+      "detail_url": "https://happyforks.com/food/melons/5308"
+    },
+    {
+      "id": 3393,
+      "name": "Mulberries - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 8,
+        "carbs_pct": 81
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/87.jpg",
+      "detail_url": "https://happyforks.com/food/mulberries/3393"
+    },
+    {
+      "id": 5231,
+      "name": "Nectarines - raw",
+      "kcal_per_100g": 44,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 6,
+        "carbs_pct": 86
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/88.jpg",
+      "detail_url": "https://happyforks.com/food/nectarines/5231"
+    },
+    {
+      "id": 4987,
+      "name": "Oheloberries - raw",
+      "kcal_per_100g": 28,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 7,
+        "carbs_pct": 89
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/oheloberries/4987"
+    },
+    {
+      "id": 5082,
+      "name": "Orange juice - raw",
+      "kcal_per_100g": 45,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 4,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/90.jpg",
+      "detail_url": "https://happyforks.com/food/orange-juice/5082"
+    },
+    {
+      "id": 6269,
+      "name": "Orange peel - raw",
+      "kcal_per_100g": 97,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 2,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/91.jpg",
+      "detail_url": "https://happyforks.com/food/orange-peel/6269"
+    },
+    {
+      "id": 2815,
+      "name": "Oranges - raw - navels",
+      "kcal_per_100g": 49,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 3,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/89.jpg",
+      "detail_url": "https://happyforks.com/food/oranges/2815"
+    },
+    {
+      "id": 7705,
+      "name": "Papayas - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 5,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/93.jpg",
+      "detail_url": "https://happyforks.com/food/papayas/7705"
+    },
+    {
+      "id": 5659,
+      "name": "Passion-fruit - (granadilla) - purple - raw",
+      "kcal_per_100g": 97,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 6,
+        "carbs_pct": 86
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/95.jpg",
+      "detail_url": "https://happyforks.com/food/passion-fruit/5659"
+    },
+    {
+      "id": 4345,
+      "name": "Passion-fruit juice - yellow - raw",
+      "kcal_per_100g": 60,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 2,
+        "carbs_pct": 94
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/passion-fruit-juice/4345"
+    },
+    {
+      "id": 4963,
+      "name": "Peaches - raw",
+      "kcal_per_100g": 39,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 5,
+        "carbs_pct": 87
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/96.jpg",
+      "detail_url": "https://happyforks.com/food/peaches/4963"
+    },
+    {
+      "id": 6982,
+      "name": "Pears - raw",
+      "kcal_per_100g": 57,
+      "macros": {
+        "protein_pct": 2,
+        "fat_pct": 2,
+        "carbs_pct": 96
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/pears/6982"
+    },
+    {
+      "id": 4758,
+      "name": "Persimmons - japanese - raw",
+      "kcal_per_100g": 70,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 2,
+        "carbs_pct": 95
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/481.jpg",
+      "detail_url": "https://happyforks.com/food/persimmons/4758"
+    },
+    {
+      "id": 7006,
+      "name": "Pineapple - raw - all varieties",
+      "kcal_per_100g": 50,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 2,
+        "carbs_pct": 94
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/97.jpg",
+      "detail_url": "https://happyforks.com/food/pineapple/7006"
+    },
+    {
+      "id": 6349,
+      "name": "Pitanga - (surinam-cherry) - raw",
+      "kcal_per_100g": 33,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 10,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/98.jpg",
+      "detail_url": "https://happyforks.com/food/pitanga/6349"
+    },
+    {
+      "id": 1989,
+      "name": "Plantains - raw",
+      "kcal_per_100g": 122,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 3,
+        "carbs_pct": 94
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/99.jpg",
+      "detail_url": "https://happyforks.com/food/plantains/1989"
+    },
+    {
+      "id": 6143,
+      "name": "Plums - raw",
+      "kcal_per_100g": 46,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 5,
+        "carbs_pct": 90
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/100.jpg",
+      "detail_url": "https://happyforks.com/food/plums/6143"
+    },
+    {
+      "id": 6181,
+      "name": "Pomegranates - raw",
+      "kcal_per_100g": 83,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 12,
+        "carbs_pct": 81
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/101.jpg",
+      "detail_url": "https://happyforks.com/food/pomegranates/6181"
+    },
+    {
+      "id": 6184,
+      "name": "Prickly pears - raw",
+      "kcal_per_100g": 41,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 10,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/102.jpg",
+      "detail_url": "https://happyforks.com/food/prickly-pears/6184"
+    },
+    {
+      "id": 5994,
+      "name": "Pummelo - raw",
+      "kcal_per_100g": 38,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 1,
+        "carbs_pct": 92
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/104.jpg",
+      "detail_url": "https://happyforks.com/food/pummelo/5994"
+    },
+    {
+      "id": 635,
+      "name": "Quinces - raw",
+      "kcal_per_100g": 57,
+      "macros": {
+        "protein_pct": 2,
+        "fat_pct": 1,
+        "carbs_pct": 96
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/105.jpg",
+      "detail_url": "https://happyforks.com/food/quinces/635"
+    },
+    {
+      "id": 623,
+      "name": "Raspberries - raw",
+      "kcal_per_100g": 52,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 10,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/108.jpg",
+      "detail_url": "https://happyforks.com/food/raspberries/623"
+    },
+    {
+      "id": 4048,
+      "name": "Rhubarb - raw",
+      "kcal_per_100g": 21,
+      "macros": {
+        "protein_pct": 14,
+        "fat_pct": 8,
+        "carbs_pct": 78
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/109.jpg",
+      "detail_url": "https://happyforks.com/food/rhubarb/4048"
+    },
+    {
+      "id": 5915,
+      "name": "Rose-apples - raw",
+      "kcal_per_100g": 25,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 10,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/111.jpg",
+      "detail_url": "https://happyforks.com/food/rose-apples/5915"
+    },
+    {
+      "id": 8034,
+      "name": "Roselle - raw",
+      "kcal_per_100g": 49,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 11,
+        "carbs_pct": 83
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/110.jpg",
+      "detail_url": "https://happyforks.com/food/roselle/8034"
+    },
+    {
+      "id": 4113,
+      "name": "Rowal - raw",
+      "kcal_per_100g": 111,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 15,
+        "carbs_pct": 78
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/rowal/4113"
+    },
+    {
+      "id": 3632,
+      "name": "Sapodilla - raw",
+      "kcal_per_100g": 83,
+      "macros": {
+        "protein_pct": 2,
+        "fat_pct": 11,
+        "carbs_pct": 87
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/112.jpg",
+      "detail_url": "https://happyforks.com/food/sapodilla/3632"
+    },
+    {
+      "id": 5031,
+      "name": "Sapote - mamey - raw",
+      "kcal_per_100g": 124,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 3,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/113.jpg",
+      "detail_url": "https://happyforks.com/food/sapote/5031"
+    },
+    {
+      "id": 2512,
+      "name": "Soursop - raw",
+      "kcal_per_100g": 66,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 4,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/114.jpg",
+      "detail_url": "https://happyforks.com/food/soursop/2512"
+    },
+    {
+      "id": 4298,
+      "name": "Strawberries - raw",
+      "kcal_per_100g": 32,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 8,
+        "carbs_pct": 85
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/115.jpg",
+      "detail_url": "https://happyforks.com/food/strawberries/4298"
+    },
+    {
+      "id": 2425,
+      "name": "Sugar-apples - (sweetsop) - raw",
+      "kcal_per_100g": 94,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 3,
+        "carbs_pct": 90
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/116.jpg",
+      "detail_url": "https://happyforks.com/food/sugar-apples/2425"
+    },
+    {
+      "id": 7786,
+      "name": "Tamarinds - raw",
+      "kcal_per_100g": 239,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 2,
+        "carbs_pct": 94
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/117.jpg",
+      "detail_url": "https://happyforks.com/food/tamarinds/7786"
+    },
+    {
+      "id": 5903,
+      "name": "Tangerine juice - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 4,
+        "carbs_pct": 92
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/tangerine-juice/5903"
+    },
+    {
+      "id": 7759,
+      "name": "Tangerines - (mandarin oranges) - raw",
+      "kcal_per_100g": 53,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 5,
+        "carbs_pct": 90
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/92.jpg",
+      "detail_url": "https://happyforks.com/food/tangerines/7759"
+    },
+    {
+      "id": 2124,
+      "name": "Watermelon - raw",
+      "kcal_per_100g": 30,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 4,
+        "carbs_pct": 89
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/118.jpg",
+      "detail_url": "https://happyforks.com/food/watermelon/2124"
+    }
+  ],
+  "vegetables": [
+    {
+      "id": 2280,
+      "name": "Alfalfa seeds - sprouted - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 42,
+        "fat_pct": 25,
+        "carbs_pct": 33
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/128.jpg",
+      "detail_url": "https://happyforks.com/food/alfalfa-seeds/2280"
+    },
+    {
+      "id": 2154,
+      "name": "Amaranth leaves - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 26,
+        "fat_pct": 12,
+        "carbs_pct": 62
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/129.jpg",
+      "detail_url": "https://happyforks.com/food/amaranth-leaves/2154"
+    },
+    {
+      "id": 5145,
+      "name": "Arrowhead - raw",
+      "kcal_per_100g": 99,
+      "macros": {
+        "protein_pct": 16,
+        "fat_pct": 3,
+        "carbs_pct": 82
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/arrowhead/5145"
+    },
+    {
+      "id": 6327,
+      "name": "Arrowroot - raw",
+      "kcal_per_100g": 65,
+      "macros": {
+        "protein_pct": 18,
+        "fat_pct": 3,
+        "carbs_pct": 79
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/226.jpg",
+      "detail_url": "https://happyforks.com/food/arrowroot/6327"
+    },
+    {
+      "id": 6096,
+      "name": "Artichokes - (globe or french) - raw",
+      "kcal_per_100g": 47,
+      "macros": {
+        "protein_pct": 17,
+        "fat_pct": 3,
+        "carbs_pct": 80
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/130.jpg",
+      "detail_url": "https://happyforks.com/food/artichokes/6096"
+    },
+    {
+      "id": 6172,
+      "name": "Arugula - raw",
+      "kcal_per_100g": 25,
+      "macros": {
+        "protein_pct": 25,
+        "fat_pct": 22,
+        "carbs_pct": 52
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/234.jpg",
+      "detail_url": "https://happyforks.com/food/arugula/6172"
+    },
+    {
+      "id": 8055,
+      "name": "Asparagus - raw",
+      "kcal_per_100g": 20,
+      "macros": {
+        "protein_pct": 27,
+        "fat_pct": 5,
+        "carbs_pct": 68
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/131.jpg",
+      "detail_url": "https://happyforks.com/food/asparagus/8055"
+    },
+    {
+      "id": 2698,
+      "name": "Balsam-pear (bitter gourd) - pods - raw",
+      "kcal_per_100g": 17,
+      "macros": {
+        "protein_pct": 14,
+        "fat_pct": 8,
+        "carbs_pct": 77
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/132.jpg",
+      "detail_url": "https://happyforks.com/food/balsam-pear/2698"
+    },
+    {
+      "id": 577,
+      "name": "Bamboo shoots - raw",
+      "kcal_per_100g": 27,
+      "macros": {
+        "protein_pct": 23,
+        "fat_pct": 9,
+        "carbs_pct": 68
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/133.jpg",
+      "detail_url": "https://happyforks.com/food/bamboo-shoots/577"
+    },
+    {
+      "id": 1433,
+      "name": "Beans - fava - in pod - raw",
+      "kcal_per_100g": 88,
+      "macros": {
+        "protein_pct": 22,
+        "fat_pct": 7,
+        "carbs_pct": 71
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/486.jpg",
+      "detail_url": "https://happyforks.com/food/beans/1433"
+    },
+    {
+      "id": 2394,
+      "name": "Beans - kidney - mature seeds - sprouted - raw",
+      "kcal_per_100g": 29,
+      "macros": {
+        "protein_pct": 35,
+        "fat_pct": 14,
+        "carbs_pct": 50
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/485.jpg",
+      "detail_url": "https://happyforks.com/food/beans/2394"
+    },
+    {
+      "id": 4368,
+      "name": "Beans - navy - mature seeds - sprouted - raw",
+      "kcal_per_100g": 67,
+      "macros": {
+        "protein_pct": 22,
+        "fat_pct": 9,
+        "carbs_pct": 69
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/484.jpg",
+      "detail_url": "https://happyforks.com/food/beans/4368"
+    },
+    {
+      "id": 2276,
+      "name": "Beans - pinto - mature seeds - sprouted - raw",
+      "kcal_per_100g": 62,
+      "macros": {
+        "protein_pct": 21,
+        "fat_pct": 12,
+        "carbs_pct": 67
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/483.jpg",
+      "detail_url": "https://happyforks.com/food/beans/2276"
+    },
+    {
+      "id": 731,
+      "name": "Beans - snap - green - raw",
+      "kcal_per_100g": 31,
+      "macros": {
+        "protein_pct": 14,
+        "fat_pct": 6,
+        "carbs_pct": 80
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/beans/731"
+    },
+    {
+      "id": 8170,
+      "name": "Beet greens - raw",
+      "kcal_per_100g": 22,
+      "macros": {
+        "protein_pct": 24,
+        "fat_pct": 5,
+        "carbs_pct": 71
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/137.jpg",
+      "detail_url": "https://happyforks.com/food/beet-greens/8170"
+    },
+    {
+      "id": 6315,
+      "name": "Beets - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 3,
+        "carbs_pct": 86
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/136.jpg",
+      "detail_url": "https://happyforks.com/food/beets/6315"
+    },
+    {
+      "id": 7361,
+      "name": "Borage - raw",
+      "kcal_per_100g": 21,
+      "macros": {
+        "protein_pct": 21,
+        "fat_pct": 28,
+        "carbs_pct": 52
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/219.jpg",
+      "detail_url": "https://happyforks.com/food/borage/7361"
+    },
+    {
+      "id": 5268,
+      "name": "Broadbeans - immature seeds - raw",
+      "kcal_per_100g": 72,
+      "macros": {
+        "protein_pct": 27,
+        "fat_pct": 7,
+        "carbs_pct": 66
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/broadbeans/5268"
+    },
+    {
+      "id": 4737,
+      "name": "Broccoli - flower clusters - raw",
+      "kcal_per_100g": 28,
+      "macros": {
+        "protein_pct": 25,
+        "fat_pct": 10,
+        "carbs_pct": 65
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/138.jpg",
+      "detail_url": "https://happyforks.com/food/broccoli/4737"
+    },
+    {
+      "id": 3210,
+      "name": "Broccoli raab - raw",
+      "kcal_per_100g": 22,
+      "macros": {
+        "protein_pct": 35,
+        "fat_pct": 19,
+        "carbs_pct": 46
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/broccoli-raab/3210"
+    },
+    {
+      "id": 2536,
+      "name": "Brussels sprouts - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 19,
+        "fat_pct": 6,
+        "carbs_pct": 75
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/139.jpg",
+      "detail_url": "https://happyforks.com/food/brussels-sprouts/2536"
+    },
+    {
+      "id": 4596,
+      "name": "Burdock root - raw",
+      "kcal_per_100g": 72,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 2,
+        "carbs_pct": 92
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/burdock-root/4596"
+    },
+    {
+      "id": 3317,
+      "name": "Butterbur - (fuki) - raw",
+      "kcal_per_100g": 14,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 2,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/140.jpg",
+      "detail_url": "https://happyforks.com/food/butterbur/3317"
+    },
+    {
+      "id": 4056,
+      "name": "Cabbage - raw",
+      "kcal_per_100g": 25,
+      "macros": {
+        "protein_pct": 13,
+        "fat_pct": 3,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/141.jpg",
+      "detail_url": "https://happyforks.com/food/cabbage/4056"
+    },
+    {
+      "id": 4466,
+      "name": "Cardoon - raw",
+      "kcal_per_100g": 17,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 5,
+        "carbs_pct": 85
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/142.jpg",
+      "detail_url": "https://happyforks.com/food/cardoon/4466"
+    },
+    {
+      "id": 5489,
+      "name": "Carrots - raw",
+      "kcal_per_100g": 41,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 5,
+        "carbs_pct": 89
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/143.jpg",
+      "detail_url": "https://happyforks.com/food/carrots/5489"
+    },
+    {
+      "id": 45,
+      "name": "Cassava - raw",
+      "kcal_per_100g": 160,
+      "macros": {
+        "protein_pct": 2,
+        "fat_pct": 1,
+        "carbs_pct": 96
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/cassava/45"
+    },
+    {
+      "id": 6209,
+      "name": "Cauliflower - raw",
+      "kcal_per_100g": 25,
+      "macros": {
+        "protein_pct": 19,
+        "fat_pct": 9,
+        "carbs_pct": 72
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/145.jpg",
+      "detail_url": "https://happyforks.com/food/cauliflower/6209"
+    },
+    {
+      "id": 1684,
+      "name": "Celeriac - raw",
+      "kcal_per_100g": 42,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 6,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/146.jpg",
+      "detail_url": "https://happyforks.com/food/celeriac/1684"
+    },
+    {
+      "id": 6010,
+      "name": "Celery - raw",
+      "kcal_per_100g": 16,
+      "macros": {
+        "protein_pct": 17,
+        "fat_pct": 9,
+        "carbs_pct": 73
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/147.jpg",
+      "detail_url": "https://happyforks.com/food/celery/6010"
+    },
+    {
+      "id": 5825,
+      "name": "Celtuce - raw",
+      "kcal_per_100g": 18,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 14,
+        "carbs_pct": 74
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/148.jpg",
+      "detail_url": "https://happyforks.com/food/celtuce/5825"
+    },
+    {
+      "id": 6423,
+      "name": "Chard - swiss - raw",
+      "kcal_per_100g": 19,
+      "macros": {
+        "protein_pct": 23,
+        "fat_pct": 9,
+        "carbs_pct": 69
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/489.jpg",
+      "detail_url": "https://happyforks.com/food/chard/6423"
+    },
+    {
+      "id": 7915,
+      "name": "Chayote - fruit - raw",
+      "kcal_per_100g": 19,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 6,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/490.jpg",
+      "detail_url": "https://happyforks.com/food/chayote/7915"
+    },
+    {
+      "id": 559,
+      "name": "Chicory greens - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 18,
+        "fat_pct": 11,
+        "carbs_pct": 72
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/chicory-greens/559"
+    },
+    {
+      "id": 6240,
+      "name": "Chicory roots - raw",
+      "kcal_per_100g": 72,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 2,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/150.jpg",
+      "detail_url": "https://happyforks.com/food/chicory-roots/6240"
+    },
+    {
+      "id": 5460,
+      "name": "Chicory - witloof - raw",
+      "kcal_per_100g": 17,
+      "macros": {
+        "protein_pct": 13,
+        "fat_pct": 5,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/149.jpg",
+      "detail_url": "https://happyforks.com/food/chicory/5460"
+    },
+    {
+      "id": 2471,
+      "name": "Chives - raw",
+      "kcal_per_100g": 30,
+      "macros": {
+        "protein_pct": 27,
+        "fat_pct": 21,
+        "carbs_pct": 52
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/151.jpg",
+      "detail_url": "https://happyforks.com/food/chives/2471"
+    },
+    {
+      "id": 3038,
+      "name": "Chrysanthemum - garland - raw",
+      "kcal_per_100g": 24,
+      "macros": {
+        "protein_pct": 35,
+        "fat_pct": 20,
+        "carbs_pct": 46
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/152.jpg",
+      "detail_url": "https://happyforks.com/food/chrysanthemum/3038"
+    },
+    {
+      "id": 2224,
+      "name": "Chrysanthemum leaves - raw",
+      "kcal_per_100g": 24,
+      "macros": {
+        "protein_pct": 35,
+        "fat_pct": 20,
+        "carbs_pct": 45
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/chrysanthemum-leaves/2224"
+    },
+    {
+      "id": 6871,
+      "name": "Collards - raw",
+      "kcal_per_100g": 32,
+      "macros": {
+        "protein_pct": 23,
+        "fat_pct": 16,
+        "carbs_pct": 61
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/154.jpg",
+      "detail_url": "https://happyforks.com/food/collards/6871"
+    },
+    {
+      "id": 2911,
+      "name": "Coriander (cilantro) leaves - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 23,
+        "fat_pct": 19,
+        "carbs_pct": 58
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/155.jpg",
+      "detail_url": "https://happyforks.com/food/coriander/2911"
+    },
+    {
+      "id": 2437,
+      "name": "Corn - sweet - white - raw",
+      "kcal_per_100g": 86,
+      "macros": {
+        "protein_pct": 9,
+        "fat_pct": 12,
+        "carbs_pct": 79
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/156.jpg",
+      "detail_url": "https://happyforks.com/food/corn/2437"
+    },
+    {
+      "id": 3977,
+      "name": "Corn - sweet - yellow - raw",
+      "kcal_per_100g": 86,
+      "macros": {
+        "protein_pct": 9,
+        "fat_pct": 13,
+        "carbs_pct": 78
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/156.jpg",
+      "detail_url": "https://happyforks.com/food/corn/3977"
+    },
+    {
+      "id": 4995,
+      "name": "Cornsalad - raw",
+      "kcal_per_100g": 21,
+      "macros": {
+        "protein_pct": 23,
+        "fat_pct": 16,
+        "carbs_pct": 61
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/157.jpg",
+      "detail_url": "https://happyforks.com/food/cornsalad/4995"
+    },
+    {
+      "id": 482,
+      "name": "Cowpeas (blackeyes) - immature seeds - raw",
+      "kcal_per_100g": 90,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 3,
+        "carbs_pct": 85
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/158.jpg",
+      "detail_url": "https://happyforks.com/food/cowpeas/482"
+    },
+    {
+      "id": 5518,
+      "name": "Cowpeas - young pods - with seeds - raw",
+      "kcal_per_100g": 44,
+      "macros": {
+        "protein_pct": 18,
+        "fat_pct": 6,
+        "carbs_pct": 76
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/158.jpg",
+      "detail_url": "https://happyforks.com/food/cowpeas/5518"
+    },
+    {
+      "id": 4527,
+      "name": "Cress - garden - raw",
+      "kcal_per_100g": 32,
+      "macros": {
+        "protein_pct": 20,
+        "fat_pct": 18,
+        "carbs_pct": 62
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/160.jpg",
+      "detail_url": "https://happyforks.com/food/cress/4527"
+    },
+    {
+      "id": 1466,
+      "name": "Cucumber - with peel - raw",
+      "kcal_per_100g": 15,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 6,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/161.jpg",
+      "detail_url": "https://happyforks.com/food/cucumber/1466"
+    },
+    {
+      "id": 6265,
+      "name": "Dandelion greens - raw",
+      "kcal_per_100g": 45,
+      "macros": {
+        "protein_pct": 15,
+        "fat_pct": 13,
+        "carbs_pct": 73
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/162.jpg",
+      "detail_url": "https://happyforks.com/food/dandelion-greens/6265"
+    },
+    {
+      "id": 4970,
+      "name": "Dock - raw",
+      "kcal_per_100g": 22,
+      "macros": {
+        "protein_pct": 22,
+        "fat_pct": 26,
+        "carbs_pct": 52
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/dock/4970"
+    },
+    {
+      "id": 6332,
+      "name": "Drumstick leaves - raw",
+      "kcal_per_100g": 64,
+      "macros": {
+        "protein_pct": 36,
+        "fat_pct": 18,
+        "carbs_pct": 46
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/169.jpg",
+      "detail_url": "https://happyforks.com/food/drumstick-leaves/6332"
+    },
+    {
+      "id": 146,
+      "name": "Drumstick pods - raw",
+      "kcal_per_100g": 37,
+      "macros": {
+        "protein_pct": 14,
+        "fat_pct": 4,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/220.jpg",
+      "detail_url": "https://happyforks.com/food/drumstick-pods/146"
+    },
+    {
+      "id": 8128,
+      "name": "Eggplant - raw",
+      "kcal_per_100g": 25,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 6,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/163.jpg",
+      "detail_url": "https://happyforks.com/food/eggplant/8128"
+    },
+    {
+      "id": 449,
+      "name": "Endive - raw",
+      "kcal_per_100g": 17,
+      "macros": {
+        "protein_pct": 18,
+        "fat_pct": 10,
+        "carbs_pct": 72
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/165.jpg",
+      "detail_url": "https://happyforks.com/food/endive/449"
+    },
+    {
+      "id": 3820,
+      "name": "Epazote - raw",
+      "kcal_per_100g": 32,
+      "macros": {
+        "protein_pct": 3,
+        "fat_pct": 14,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/239.jpg",
+      "detail_url": "https://happyforks.com/food/epazote/3820"
+    },
+    {
+      "id": 4158,
+      "name": "Eppaw - raw",
+      "kcal_per_100g": 150,
+      "macros": {
+        "protein_pct": 9,
+        "fat_pct": 10,
+        "carbs_pct": 81
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/eppaw/4158"
+    },
+    {
+      "id": 691,
+      "name": "Fennel - bulb - raw",
+      "kcal_per_100g": 31,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 5,
+        "carbs_pct": 85
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/233.jpg",
+      "detail_url": "https://happyforks.com/food/fennel/691"
+    },
+    {
+      "id": 2885,
+      "name": "Fiddlehead ferns - raw",
+      "kcal_per_100g": 34,
+      "macros": {
+        "protein_pct": 32,
+        "fat_pct": 10,
+        "carbs_pct": 58
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/244.jpg",
+      "detail_url": "https://happyforks.com/food/fiddlehead-ferns/2885"
+    },
+    {
+      "id": 469,
+      "name": "Fireweed - leaves - raw",
+      "kcal_per_100g": 103,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 22,
+        "carbs_pct": 67
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/240.jpg",
+      "detail_url": "https://happyforks.com/food/fireweed/469"
+    },
+    {
+      "id": 3200,
+      "name": "Garlic - raw",
+      "kcal_per_100g": 149,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 3,
+        "carbs_pct": 85
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/166.jpg",
+      "detail_url": "https://happyforks.com/food/garlic/3200"
+    },
+    {
+      "id": 5858,
+      "name": "Ginger root - raw",
+      "kcal_per_100g": 80,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 8,
+        "carbs_pct": 86
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/167.jpg",
+      "detail_url": "https://happyforks.com/food/ginger-root/5858"
+    },
+    {
+      "id": 5690,
+      "name": "Gourd - white-flowered (calabash) - raw",
+      "kcal_per_100g": 14,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 1,
+        "carbs_pct": 88
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/168.jpg",
+      "detail_url": "https://happyforks.com/food/gourd/5690"
+    },
+    {
+      "id": 7206,
+      "name": "Grape leaves - raw",
+      "kcal_per_100g": 93,
+      "macros": {
+        "protein_pct": 15,
+        "fat_pct": 19,
+        "carbs_pct": 66
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/237.jpg",
+      "detail_url": "https://happyforks.com/food/grape-leaves/7206"
+    },
+    {
+      "id": 6900,
+      "name": "Hearts of palm - raw",
+      "kcal_per_100g": 115,
+      "macros": {
+        "protein_pct": 9,
+        "fat_pct": 2,
+        "carbs_pct": 89
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/hearts-of-palm/6900"
+    },
+    {
+      "id": 5859,
+      "name": "Hyacinth-beans - immature seeds - raw",
+      "kcal_per_100g": 46,
+      "macros": {
+        "protein_pct": 16,
+        "fat_pct": 4,
+        "carbs_pct": 81
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/170.jpg",
+      "detail_url": "https://happyforks.com/food/hyacinth-beans/5859"
+    },
+    {
+      "id": 6630,
+      "name": "Jerusalem-artichokes - raw",
+      "kcal_per_100g": 73,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 0,
+        "carbs_pct": 92
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/171.jpg",
+      "detail_url": "https://happyforks.com/food/jerusalem-artichokes/6630"
+    },
+    {
+      "id": 7751,
+      "name": "Jew's ear - (pepeao) - raw",
+      "kcal_per_100g": 25,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 1,
+        "carbs_pct": 94
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/172.jpg",
+      "detail_url": "https://happyforks.com/food/jew-ear/7751"
+    },
+    {
+      "id": 4017,
+      "name": "Jute - potherb - raw",
+      "kcal_per_100g": 34,
+      "macros": {
+        "protein_pct": 33,
+        "fat_pct": 6,
+        "carbs_pct": 61
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/173.jpg",
+      "detail_url": "https://happyforks.com/food/jute/4017"
+    },
+    {
+      "id": 4032,
+      "name": "Kale - raw",
+      "kcal_per_100g": 49,
+      "macros": {
+        "protein_pct": 21,
+        "fat_pct": 16,
+        "carbs_pct": 63
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/174.jpg",
+      "detail_url": "https://happyforks.com/food/kale/4032"
+    },
+    {
+      "id": 534,
+      "name": "Kohlrabi - raw",
+      "kcal_per_100g": 27,
+      "macros": {
+        "protein_pct": 15,
+        "fat_pct": 3,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/175.jpg",
+      "detail_url": "https://happyforks.com/food/kohlrabi/534"
+    },
+    {
+      "id": 5303,
+      "name": "Lambsquarters - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 24,
+        "fat_pct": 16,
+        "carbs_pct": 61
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/176.jpg",
+      "detail_url": "https://happyforks.com/food/lambsquarters/5303"
+    },
+    {
+      "id": 549,
+      "name": "Leeks - (bulb and lower leaf-portion) - raw",
+      "kcal_per_100g": 61,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 4,
+        "carbs_pct": 89
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/177.jpg",
+      "detail_url": "https://happyforks.com/food/leeks/549"
+    },
+    {
+      "id": 2073,
+      "name": "Lemon grass (citronella) - raw",
+      "kcal_per_100g": 99,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 4,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/236.jpg",
+      "detail_url": "https://happyforks.com/food/lemon-grass/2073"
+    },
+    {
+      "id": 2878,
+      "name": "Lentils - sprouted - raw",
+      "kcal_per_100g": 106,
+      "macros": {
+        "protein_pct": 21,
+        "fat_pct": 4,
+        "carbs_pct": 75
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/178.jpg",
+      "detail_url": "https://happyforks.com/food/lentils/2878"
+    },
+    {
+      "id": 7513,
+      "name": "Lettuce - cos or romaine - raw",
+      "kcal_per_100g": 17,
+      "macros": {
+        "protein_pct": 17,
+        "fat_pct": 15,
+        "carbs_pct": 68
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/179.jpg",
+      "detail_url": "https://happyforks.com/food/lettuce/7513"
+    },
+    {
+      "id": 4011,
+      "name": "Lima beans - immature seeds - raw",
+      "kcal_per_100g": 113,
+      "macros": {
+        "protein_pct": 21,
+        "fat_pct": 6,
+        "carbs_pct": 73
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/134.jpg",
+      "detail_url": "https://happyforks.com/food/lima-beans/4011"
+    },
+    {
+      "id": 195,
+      "name": "Lotus root - raw",
+      "kcal_per_100g": 74,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 1,
+        "carbs_pct": 89
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/180.jpg",
+      "detail_url": "https://happyforks.com/food/lotus-root/195"
+    },
+    {
+      "id": 12983,
+      "name": "Mixed salad greens - raw",
+      "kcal_per_100g": 17,
+      "macros": {
+        "protein_pct": 22,
+        "fat_pct": 11,
+        "carbs_pct": 67
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/mixed-salad-greens/12983"
+    },
+    {
+      "id": 8161,
+      "name": "Mountain yam - hawaii - raw",
+      "kcal_per_100g": 67,
+      "macros": {
+        "protein_pct": 6,
+        "fat_pct": 1,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/181.jpg",
+      "detail_url": "https://happyforks.com/food/mountain-yam/8161"
+    },
+    {
+      "id": 4141,
+      "name": "Mung beans - mature seeds - sprouted - raw",
+      "kcal_per_100g": 30,
+      "macros": {
+        "protein_pct": 25,
+        "fat_pct": 5,
+        "carbs_pct": 70
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/135.jpg",
+      "detail_url": "https://happyforks.com/food/mung-beans/4141"
+    },
+    {
+      "id": 6493,
+      "name": "Mushrooms - brown - italian - or crimini - raw",
+      "kcal_per_100g": 22,
+      "macros": {
+        "protein_pct": 29,
+        "fat_pct": 4,
+        "carbs_pct": 67
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/500.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/6493"
+    },
+    {
+      "id": 3239,
+      "name": "Mushrooms - Chanterelle - raw",
+      "kcal_per_100g": 38,
+      "macros": {
+        "protein_pct": 16,
+        "fat_pct": 12,
+        "carbs_pct": 72
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/498.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/3239"
+    },
+    {
+      "id": 7816,
+      "name": "Mushrooms - enoki - raw",
+      "kcal_per_100g": 37,
+      "macros": {
+        "protein_pct": 19,
+        "fat_pct": 7,
+        "carbs_pct": 74
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/497.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/7816"
+    },
+    {
+      "id": 5847,
+      "name": "Mushrooms - maitake - raw",
+      "kcal_per_100g": 31,
+      "macros": {
+        "protein_pct": 16,
+        "fat_pct": 5,
+        "carbs_pct": 78
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/495.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/5847"
+    },
+    {
+      "id": 4164,
+      "name": "Mushrooms - morel - raw",
+      "kcal_per_100g": 31,
+      "macros": {
+        "protein_pct": 27,
+        "fat_pct": 16,
+        "carbs_pct": 58
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/499.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/4164"
+    },
+    {
+      "id": 6021,
+      "name": "Mushrooms - oyster - raw",
+      "kcal_per_100g": 33,
+      "macros": {
+        "protein_pct": 26,
+        "fat_pct": 10,
+        "carbs_pct": 64
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/494.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/6021"
+    },
+    {
+      "id": 7236,
+      "name": "Mushrooms - portabella - raw",
+      "kcal_per_100g": 22,
+      "macros": {
+        "protein_pct": 25,
+        "fat_pct": 13,
+        "carbs_pct": 61
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/493.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/7236"
+    },
+    {
+      "id": 5621,
+      "name": "Mushrooms - shiitake - raw",
+      "kcal_per_100g": 34,
+      "macros": {
+        "protein_pct": 17,
+        "fat_pct": 12,
+        "carbs_pct": 70
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/491.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/5621"
+    },
+    {
+      "id": 4994,
+      "name": "Mushrooms - white - raw",
+      "kcal_per_100g": 22,
+      "macros": {
+        "protein_pct": 36,
+        "fat_pct": 13,
+        "carbs_pct": 51
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/492.jpg",
+      "detail_url": "https://happyforks.com/food/mushrooms/4994"
+    },
+    {
+      "id": 1073,
+      "name": "Mustard greens - raw",
+      "kcal_per_100g": 27,
+      "macros": {
+        "protein_pct": 26,
+        "fat_pct": 13,
+        "carbs_pct": 61
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/182.jpg",
+      "detail_url": "https://happyforks.com/food/mustard-greens/1073"
+    },
+    {
+      "id": 1751,
+      "name": "Mustard spinach - (tendergreen) - raw",
+      "kcal_per_100g": 22,
+      "macros": {
+        "protein_pct": 25,
+        "fat_pct": 12,
+        "carbs_pct": 64
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/mustard-spinach/1751"
+    },
+    {
+      "id": 2947,
+      "name": "New Zealand spinach - raw",
+      "kcal_per_100g": 14,
+      "macros": {
+        "protein_pct": 26,
+        "fat_pct": 12,
+        "carbs_pct": 63
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/183.jpg",
+      "detail_url": "https://happyforks.com/food/new-zealand-spinach/2947"
+    },
+    {
+      "id": 7182,
+      "name": "Nopales - raw",
+      "kcal_per_100g": 16,
+      "macros": {
+        "protein_pct": 20,
+        "fat_pct": 5,
+        "carbs_pct": 75
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/235.jpg",
+      "detail_url": "https://happyforks.com/food/nopales/7182"
+    },
+    {
+      "id": 1228,
+      "name": "Okra - raw",
+      "kcal_per_100g": 33,
+      "macros": {
+        "protein_pct": 14,
+        "fat_pct": 5,
+        "carbs_pct": 81
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/184.jpg",
+      "detail_url": "https://happyforks.com/food/okra/1228"
+    },
+    {
+      "id": 2429,
+      "name": "Onions - raw",
+      "kcal_per_100g": 40,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 2,
+        "carbs_pct": 90
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/185.jpg",
+      "detail_url": "https://happyforks.com/food/onions/2429"
+    },
+    {
+      "id": 5520,
+      "name": "Parsnips - raw",
+      "kcal_per_100g": 75,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 3,
+        "carbs_pct": 92
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/188.jpg",
+      "detail_url": "https://happyforks.com/food/parsnips/5520"
+    },
+    {
+      "id": 6813,
+      "name": "Peas - green - raw",
+      "kcal_per_100g": 81,
+      "macros": {
+        "protein_pct": 23,
+        "fat_pct": 4,
+        "carbs_pct": 73
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/189.jpg",
+      "detail_url": "https://happyforks.com/food/peas/6813"
+    },
+    {
+      "id": 11238,
+      "name": "Pepper - hot chili - raw",
+      "kcal_per_100g": 40,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 7,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/238.jpg",
+      "detail_url": "https://happyforks.com/food/pepper/11238"
+    },
+    {
+      "id": 2077,
+      "name": "Peppers - hot chili - green - raw",
+      "kcal_per_100g": 40,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 4,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/502.jpg",
+      "detail_url": "https://happyforks.com/food/peppers/2077"
+    },
+    {
+      "id": 4384,
+      "name": "Peppers - hungarian - raw",
+      "kcal_per_100g": 29,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 12,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/504.jpg",
+      "detail_url": "https://happyforks.com/food/peppers/4384"
+    },
+    {
+      "id": 5946,
+      "name": "Peppers - jalapeno - raw",
+      "kcal_per_100g": 29,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 11,
+        "carbs_pct": 81
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/503.jpg",
+      "detail_url": "https://happyforks.com/food/peppers/5946"
+    },
+    {
+      "id": 5728,
+      "name": "Peppers - serrano - raw",
+      "kcal_per_100g": 32,
+      "macros": {
+        "protein_pct": 13,
+        "fat_pct": 12,
+        "carbs_pct": 75
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/506.jpg",
+      "detail_url": "https://happyforks.com/food/peppers/5728"
+    },
+    {
+      "id": 5762,
+      "name": "Peppers - sweet - green - raw",
+      "kcal_per_100g": 20,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 7,
+        "carbs_pct": 82
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/501.jpg",
+      "detail_url": "https://happyforks.com/food/peppers/5762"
+    },
+    {
+      "id": 5347,
+      "name": "Peppers - sweet - red - raw",
+      "kcal_per_100g": 31,
+      "macros": {
+        "protein_pct": 13,
+        "fat_pct": 9,
+        "carbs_pct": 78
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/501.jpg",
+      "detail_url": "https://happyforks.com/food/peppers/5347"
+    },
+    {
+      "id": 599,
+      "name": "Peppers - sweet - yellow - raw",
+      "kcal_per_100g": 27,
+      "macros": {
+        "protein_pct": 9,
+        "fat_pct": 7,
+        "carbs_pct": 84
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/501.jpg",
+      "detail_url": "https://happyforks.com/food/peppers/599"
+    },
+    {
+      "id": 3736,
+      "name": "Pigeon peas - immature seeds - raw",
+      "kcal_per_100g": 136,
+      "macros": {
+        "protein_pct": 18,
+        "fat_pct": 10,
+        "carbs_pct": 72
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/pigeon-peas/3736"
+    },
+    {
+      "id": 7849,
+      "name": "Pokeberry shoots - (poke) - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 28,
+        "fat_pct": 15,
+        "carbs_pct": 58
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/pokeberry-shoots/7849"
+    },
+    {
+      "id": 3791,
+      "name": "Potatoes - flesh and skin - raw",
+      "kcal_per_100g": 77,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 1,
+        "carbs_pct": 92
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/potatoes/3791"
+    },
+    {
+      "id": 4949,
+      "name": "Potatoes - raw - skin",
+      "kcal_per_100g": 58,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 1,
+        "carbs_pct": 86
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/potatoes/4949"
+    },
+    {
+      "id": 4680,
+      "name": "Potatoes - red - flesh and skin - raw",
+      "kcal_per_100g": 70,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 2,
+        "carbs_pct": 91
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/517.jpg",
+      "detail_url": "https://happyforks.com/food/potatoes/4680"
+    },
+    {
+      "id": 4971,
+      "name": "Potatoes - russet - flesh and skin - raw",
+      "kcal_per_100g": 79,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 1,
+        "carbs_pct": 92
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/518.jpg",
+      "detail_url": "https://happyforks.com/food/potatoes/4971"
+    },
+    {
+      "id": 525,
+      "name": "Potatoes - white - flesh and skin - raw",
+      "kcal_per_100g": 69,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 1,
+        "carbs_pct": 92
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/516.jpg",
+      "detail_url": "https://happyforks.com/food/potatoes/525"
+    },
+    {
+      "id": 2777,
+      "name": "Pumpkin flowers - raw",
+      "kcal_per_100g": 15,
+      "macros": {
+        "protein_pct": 17,
+        "fat_pct": 4,
+        "carbs_pct": 79
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/195.jpg",
+      "detail_url": "https://happyforks.com/food/pumpkin-flowers/2777"
+    },
+    {
+      "id": 1108,
+      "name": "Pumpkin leaves - raw",
+      "kcal_per_100g": 19,
+      "macros": {
+        "protein_pct": 40,
+        "fat_pct": 17,
+        "carbs_pct": 43
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/pumpkin-leaves/1108"
+    },
+    {
+      "id": 1434,
+      "name": "Pumpkin - raw",
+      "kcal_per_100g": 26,
+      "macros": {
+        "protein_pct": 9,
+        "fat_pct": 3,
+        "carbs_pct": 88
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/196.jpg",
+      "detail_url": "https://happyforks.com/food/pumpkin/1434"
+    },
+    {
+      "id": 3093,
+      "name": "Purslane - raw",
+      "kcal_per_100g": 20,
+      "macros": {
+        "protein_pct": 25,
+        "fat_pct": 15,
+        "carbs_pct": 60
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/197.jpg",
+      "detail_url": "https://happyforks.com/food/purslane/3093"
+    },
+    {
+      "id": 3743,
+      "name": "Radicchio - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 15,
+        "fat_pct": 9,
+        "carbs_pct": 76
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/231.jpg",
+      "detail_url": "https://happyforks.com/food/radicchio/3743"
+    },
+    {
+      "id": 7022,
+      "name": "Radish seeds - sprouted - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 21,
+        "fat_pct": 48,
+        "carbs_pct": 31
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/225.jpg",
+      "detail_url": "https://happyforks.com/food/radish-seeds/7022"
+    },
+    {
+      "id": 581,
+      "name": "Radishes - raw",
+      "kcal_per_100g": 16,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 5,
+        "carbs_pct": 83
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/198.jpg",
+      "detail_url": "https://happyforks.com/food/radishes/581"
+    },
+    {
+      "id": 345,
+      "name": "Rutabagas - raw",
+      "kcal_per_100g": 37,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 4,
+        "carbs_pct": 88
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/199.jpg",
+      "detail_url": "https://happyforks.com/food/rutabagas/345"
+    },
+    {
+      "id": 5623,
+      "name": "Salsify - (vegetable oyster) - raw",
+      "kcal_per_100g": 82,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 2,
+        "carbs_pct": 87
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/200.jpg",
+      "detail_url": "https://happyforks.com/food/salsify/5623"
+    },
+    {
+      "id": 5346,
+      "name": "Seaweed - agar - raw",
+      "kcal_per_100g": 26,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 1,
+        "carbs_pct": 94
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/seaweed/5346"
+    },
+    {
+      "id": 6392,
+      "name": "Seaweed - irishmoss - raw",
+      "kcal_per_100g": 49,
+      "macros": {
+        "protein_pct": 8,
+        "fat_pct": 3,
+        "carbs_pct": 90
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/seaweed/6392"
+    },
+    {
+      "id": 4950,
+      "name": "Seaweed - kelp - raw",
+      "kcal_per_100g": 43,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 11,
+        "carbs_pct": 80
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/521.jpg",
+      "detail_url": "https://happyforks.com/food/seaweed/4950"
+    },
+    {
+      "id": 2175,
+      "name": "Seaweed - laver - raw",
+      "kcal_per_100g": 35,
+      "macros": {
+        "protein_pct": 41,
+        "fat_pct": 7,
+        "carbs_pct": 52
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/522.jpg",
+      "detail_url": "https://happyforks.com/food/seaweed/2175"
+    },
+    {
+      "id": 10814,
+      "name": "Seaweed - raw",
+      "kcal_per_100g": 38,
+      "macros": {
+        "protein_pct": 15,
+        "fat_pct": 6,
+        "carbs_pct": 79
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/seaweed/10814"
+    },
+    {
+      "id": 8068,
+      "name": "Seaweed - spirulina - raw",
+      "kcal_per_100g": 26,
+      "macros": {
+        "protein_pct": 55,
+        "fat_pct": 12,
+        "carbs_pct": 33
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/519.jpg",
+      "detail_url": "https://happyforks.com/food/seaweed/8068"
+    },
+    {
+      "id": 7007,
+      "name": "Seaweed - wakame - raw",
+      "kcal_per_100g": 45,
+      "macros": {
+        "protein_pct": 16,
+        "fat_pct": 12,
+        "carbs_pct": 72
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/520.jpg",
+      "detail_url": "https://happyforks.com/food/seaweed/7007"
+    },
+    {
+      "id": 5998,
+      "name": "Sesbania flower - raw",
+      "kcal_per_100g": 27,
+      "macros": {
+        "protein_pct": 11,
+        "fat_pct": 1,
+        "carbs_pct": 87
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/202.jpg",
+      "detail_url": "https://happyforks.com/food/sesbania-flower/5998"
+    },
+    {
+      "id": 316,
+      "name": "Shallots - raw",
+      "kcal_per_100g": 72,
+      "macros": {
+        "protein_pct": 10,
+        "fat_pct": 1,
+        "carbs_pct": 89
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/221.jpg",
+      "detail_url": "https://happyforks.com/food/shallots/316"
+    },
+    {
+      "id": 7412,
+      "name": "Soybeans - green - raw",
+      "kcal_per_100g": 147,
+      "macros": {
+        "protein_pct": 31,
+        "fat_pct": 39,
+        "carbs_pct": 31
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/523.jpg",
+      "detail_url": "https://happyforks.com/food/soybeans/7412"
+    },
+    {
+      "id": 4691,
+      "name": "Soybeans - mature seeds - sprouted - raw",
+      "kcal_per_100g": 122,
+      "macros": {
+        "protein_pct": 26,
+        "fat_pct": 46,
+        "carbs_pct": 28
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/soybeans/4691"
+    },
+    {
+      "id": 1183,
+      "name": "Spinach - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 30,
+        "fat_pct": 14,
+        "carbs_pct": 56
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/203.jpg",
+      "detail_url": "https://happyforks.com/food/spinach/1183"
+    },
+    {
+      "id": 683,
+      "name": "Squash - summer - zucchini - includes skin - raw",
+      "kcal_per_100g": 17,
+      "macros": {
+        "protein_pct": 18,
+        "fat_pct": 16,
+        "carbs_pct": 66
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/204.jpg",
+      "detail_url": "https://happyforks.com/food/squash/683"
+    },
+    {
+      "id": 7227,
+      "name": "Squash - winter - butternut - raw",
+      "kcal_per_100g": 45,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 2,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/204.jpg",
+      "detail_url": "https://happyforks.com/food/squash/7227"
+    },
+    {
+      "id": 5827,
+      "name": "Squash - zucchini - baby - raw",
+      "kcal_per_100g": 21,
+      "macros": {
+        "protein_pct": 31,
+        "fat_pct": 16,
+        "carbs_pct": 53
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/204.jpg",
+      "detail_url": "https://happyforks.com/food/squash/5827"
+    },
+    {
+      "id": 5117,
+      "name": "Succotash - (corn and limas) - raw",
+      "kcal_per_100g": 99,
+      "macros": {
+        "protein_pct": 14,
+        "fat_pct": 9,
+        "carbs_pct": 77
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/succotash/5117"
+    },
+    {
+      "id": 2601,
+      "name": "Swamp cabbage - (skunk cabbage) - raw",
+      "kcal_per_100g": 19,
+      "macros": {
+        "protein_pct": 33,
+        "fat_pct": 9,
+        "carbs_pct": 58
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/205.jpg",
+      "detail_url": "https://happyforks.com/food/swamp-cabbage/2601"
+    },
+    {
+      "id": 3279,
+      "name": "Sweet potato leaves - raw",
+      "kcal_per_100g": 42,
+      "macros": {
+        "protein_pct": 15,
+        "fat_pct": 10,
+        "carbs_pct": 75
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/206.jpg",
+      "detail_url": "https://happyforks.com/food/sweet-potato-leaves/3279"
+    },
+    {
+      "id": 3246,
+      "name": "Sweet potato - raw - unprepared",
+      "kcal_per_100g": 86,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 0,
+        "carbs_pct": 94
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/207.jpg",
+      "detail_url": "https://happyforks.com/food/sweet-potato/3246"
+    },
+    {
+      "id": 4326,
+      "name": "Taro - raw",
+      "kcal_per_100g": 112,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 1,
+        "carbs_pct": 95
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/208.jpg",
+      "detail_url": "https://happyforks.com/food/taro/4326"
+    },
+    {
+      "id": 1739,
+      "name": "Taro shoots - raw",
+      "kcal_per_100g": 11,
+      "macros": {
+        "protein_pct": 20,
+        "fat_pct": 7,
+        "carbs_pct": 73
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/taro-shoots/1739"
+    },
+    {
+      "id": 5862,
+      "name": "Tomatillos - raw",
+      "kcal_per_100g": 32,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 27,
+        "carbs_pct": 66
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/232.jpg",
+      "detail_url": "https://happyforks.com/food/tomatillos/5862"
+    },
+    {
+      "id": 5281,
+      "name": "Tomatoes - green - raw",
+      "kcal_per_100g": 23,
+      "macros": {
+        "protein_pct": 13,
+        "fat_pct": 7,
+        "carbs_pct": 80
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/527.jpg",
+      "detail_url": "https://happyforks.com/food/tomatoes/5281"
+    },
+    {
+      "id": 2495,
+      "name": "Tomatoes - orange - raw",
+      "kcal_per_100g": 16,
+      "macros": {
+        "protein_pct": 18,
+        "fat_pct": 10,
+        "carbs_pct": 72
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/528.jpg",
+      "detail_url": "https://happyforks.com/food/tomatoes/2495"
+    },
+    {
+      "id": 4729,
+      "name": "Tomatoes - red - ripe - raw - year round average",
+      "kcal_per_100g": 18,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 9,
+        "carbs_pct": 78
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/524.jpg",
+      "detail_url": "https://happyforks.com/food/tomatoes/4729"
+    },
+    {
+      "id": 4571,
+      "name": "Tomatoes - yellow - raw",
+      "kcal_per_100g": 15,
+      "macros": {
+        "protein_pct": 16,
+        "fat_pct": 14,
+        "carbs_pct": 70
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/526.jpg",
+      "detail_url": "https://happyforks.com/food/tomatoes/4571"
+    },
+    {
+      "id": 4585,
+      "name": "Turnip greens - raw",
+      "kcal_per_100g": 32,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 8,
+        "carbs_pct": 80
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/213.jpg",
+      "detail_url": "https://happyforks.com/food/turnip-greens/4585"
+    },
+    {
+      "id": 6440,
+      "name": "Turnips - raw",
+      "kcal_per_100g": 28,
+      "macros": {
+        "protein_pct": 9,
+        "fat_pct": 3,
+        "carbs_pct": 88
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/212.jpg",
+      "detail_url": "https://happyforks.com/food/turnips/6440"
+    },
+    {
+      "id": 5187,
+      "name": "Vinespinach - (basella) - raw",
+      "kcal_per_100g": 19,
+      "macros": {
+        "protein_pct": 23,
+        "fat_pct": 13,
+        "carbs_pct": 64
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/vinespinach/5187"
+    },
+    {
+      "id": 6082,
+      "name": "Wasabi - root - raw",
+      "kcal_per_100g": 109,
+      "macros": {
+        "protein_pct": 12,
+        "fat_pct": 5,
+        "carbs_pct": 83
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/243.jpg",
+      "detail_url": "https://happyforks.com/food/wasabi/6082"
+    },
+    {
+      "id": 4762,
+      "name": "Waterchestnuts - chinese - (matai) - raw",
+      "kcal_per_100g": 97,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 1,
+        "carbs_pct": 95
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/waterchestnuts/4762"
+    },
+    {
+      "id": 3580,
+      "name": "Watercress - raw",
+      "kcal_per_100g": 11,
+      "macros": {
+        "protein_pct": 51,
+        "fat_pct": 8,
+        "carbs_pct": 42
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/215.jpg",
+      "detail_url": "https://happyforks.com/food/watercress/3580"
+    },
+    {
+      "id": 1714,
+      "name": "Waxgourd - (chinese preserving melon) - raw",
+      "kcal_per_100g": 13,
+      "macros": {
+        "protein_pct": 7,
+        "fat_pct": 13,
+        "carbs_pct": 80
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/waxgourd/1714"
+    },
+    {
+      "id": 2583,
+      "name": "Winged bean leaves - raw",
+      "kcal_per_100g": 74,
+      "macros": {
+        "protein_pct": 19,
+        "fat_pct": 12,
+        "carbs_pct": 68
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/winged-bean-leaves/2583"
+    },
+    {
+      "id": 7014,
+      "name": "Winged bean tuber - raw",
+      "kcal_per_100g": 148,
+      "macros": {
+        "protein_pct": 22,
+        "fat_pct": 5,
+        "carbs_pct": 73
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/winged-bean-tuber/7014"
+    },
+    {
+      "id": 7422,
+      "name": "Winged beans - immature seeds - raw",
+      "kcal_per_100g": 49,
+      "macros": {
+        "protein_pct": 49,
+        "fat_pct": 15,
+        "carbs_pct": 36
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/216.jpg",
+      "detail_url": "https://happyforks.com/food/winged-beans/7422"
+    },
+    {
+      "id": 7950,
+      "name": "Yam - raw",
+      "kcal_per_100g": 118,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 1,
+        "carbs_pct": 95
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/217.jpg",
+      "detail_url": "https://happyforks.com/food/yam/7950"
+    },
+    {
+      "id": 4246,
+      "name": "Yambean (jicama) - raw",
+      "kcal_per_100g": 38,
+      "macros": {
+        "protein_pct": 5,
+        "fat_pct": 2,
+        "carbs_pct": 93
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/218.jpg",
+      "detail_url": "https://happyforks.com/food/yambean/4246"
+    },
+    {
+      "id": 6424,
+      "name": "Yardlong bean - raw",
+      "kcal_per_100g": 47,
+      "macros": {
+        "protein_pct": 21,
+        "fat_pct": 7,
+        "carbs_pct": 72
+      },
+      "image_url": "https://happyforks.com/static/foto/prod/s/159.jpg",
+      "detail_url": "https://happyforks.com/food/yardlong-bean/6424"
+    },
+    {
+      "id": 4333,
+      "name": "Yautia (tannier) - raw",
+      "kcal_per_100g": 98,
+      "macros": {
+        "protein_pct": 4,
+        "fat_pct": 3,
+        "carbs_pct": 92
+      },
+      "image_url": null,
+      "detail_url": "https://happyforks.com/food/yautia/4333"
+    }
+  ]
+}
